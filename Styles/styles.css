@@ -1,0 +1,126 @@
+:root {
+    --primary-color: #393E46;
+    --accent-color: #00ADB5;
+    --bg-color: #222831;
+    --font-color: #EEEEEE;
+    --main-font : 'Roboto', sans-serif;
+    --text-font : 'Montserrat', sans-serif;
+
+}
+
+html {
+  box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  background-color: var(--bg-color);
+}
+
+.logo {
+    font-family: var(--main-font);
+    color: var(--font-color);
+    font-size: 24px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 10em;
+    margin-top: 1em;
+    margin-left: 10em;
+}
+
+.nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px
+}
+
+.nav  a {
+    text-decoration: none;
+    font-family: var(--text-font);
+    color: var(--font-color);
+    font-size: 18px;
+}
+
+/** Main **/ 
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10em;
+    margin-right: 10em;
+    margin-top: 2em;
+    gap: 20px;
+}
+
+.herocont {
+    display: flex;
+    flex-direction: column;
+}
+
+.herocont p {
+    font-family: var(--text-font);
+    color: var(--font-color);
+    font-size: 18px;
+}
+.hero h1 {
+    font-family: var(--main-font);
+    font-size: 48px;
+    color: var(--font-color);
+}
+
+.herocont a {
+    font-family: var(--main-font);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    color: var(--font-color);
+    background-color: #00ADB5;
+    padding: 5px;
+    width: 100px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.herocont a:hover {
+    background-color: #393E46;
+}
+
+.main {
+    background-color: #EEEEEE;
+}
+
+.main h1 {
+    font-family: var(--main-font);
+    font-size: 36px;
+    color: var(--bg-color);
+    text-align: center;
+    padding: 1em;
+}
+
+.boxes {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 3em;
+}
+
+.box {
+    display: flex;
+    background-color: transparent;
+    border: 4px solid var(--accent-color);
+    height: 150px;
+    width: 150px;
+    border-radius: 10px;
+}
