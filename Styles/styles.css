@@ -98,6 +98,8 @@ body {
 
 .main {
     background-color: #EEEEEE;
+    padding-bottom: 2em;
+
 }
 
 .main h1 {
@@ -110,12 +112,22 @@ body {
 
 .boxes {
     display: flex;
-    flex-direction: row;
     justify-content: center;
-    align-items: center;
+    align-items: flex-start;
     gap: 3em;
 }
+.item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 150px;
+}
 
+.item p {
+    margin-top: 10px;
+    font-family: var(--text-font);
+}
 .box {
     display: flex;
     background-color: transparent;
@@ -123,4 +135,93 @@ body {
     height: 150px;
     width: 150px;
     border-radius: 10px;
+}
+
+.quote {
+    background-color: var(--primary-color);
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.qquote {
+    font-family: var(--text-font);
+    font-style: italic;
+    color: var(--font-color);
+    text-align: center;
+    font-size: 36px;
+    width: 700px;
+}
+
+.aquote {
+    font-family: var(--main-font);
+    font-weight: bold;
+    font-size: 18px;
+    color: var(--font-color);
+    margin-left: 300px;
+}
+
+.sign {
+    display: flex;
+    background-color: var(--font-color);
+    justify-content: center;
+    align-items: center;
+}
+
+.signcont {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--primary-color);
+    margin: 100px;
+    width: 700px;
+    padding: 20px;
+    border-radius: 10px;
+   
+}
+
+.button {
+    font-family: var(--main-font);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    color: var(--font-color);
+    background-color: #00ADB5;
+    padding: 5px;
+    width: 100px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color: var(--bg-color);
+}
+.boldsign {
+    font-family: var(--main-font);
+    font-weight: bold;
+    color: var(--font-color);
+}
+
+.signtext {
+    font-family: var(--main-font);
+    color: var(--font-color);
+}
+.footer {
+    text-align: center;
+    background-color: var(--bg-color);
+    margin-top: auto;
+
+}
+
+.footer p {
+    font-size: 14px;
+    font-family: var(--text-font);
+    color: var(--font-color);
+}
+
+.textgroup {
+    display: flex;
+    flex-direction: column;
 }
